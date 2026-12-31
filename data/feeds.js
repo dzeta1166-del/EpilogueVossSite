@@ -34,8 +34,15 @@ window.FEEDS = {
   ]
  },
  "telegram": {
-  "updated": "2026-12-27T01:33:24Z",
+  "updated": "2026-12-31T16:03:47Z",
   "items": [
+   {
+    "id": "GigaSynapse/60",
+    "url": "https://t.me/GigaSynapse/60",
+    "date": "2026-12-31T13:26:35+00:00",
+    "text": "Скоро...",
+    "image": ""
+   },
    {
     "id": "GigaSynapse/56",
     "url": "https://t.me/GigaSynapse/56",
@@ -96,13 +103,6 @@ window.FEEDS = {
     "id": "GigaSynapse/43",
     "url": "https://t.me/GigaSynapse/43",
     "date": "2026-08-13T13:01:40+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
-   },
-   {
-    "id": "GigaSynapse/41",
-    "url": "https://t.me/GigaSynapse/41",
-    "date": "2026-08-13T13:01:39+00:00",
     "text": "",
     "image": "//telegram.org/img/emoji/40/E29DA4.png"
    }
