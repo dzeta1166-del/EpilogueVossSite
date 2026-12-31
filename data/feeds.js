@@ -34,77 +34,28 @@ window.FEEDS = {
   ]
  },
  "telegram": {
-  "updated": "2026-12-31T16:03:47Z",
+  "updated": "2026-12-31T22:03:36Z",
   "items": [
    {
-    "id": "GigaSynapse/60",
-    "url": "https://t.me/GigaSynapse/60",
-    "date": "2026-12-31T13:26:35+00:00",
-    "text": "Скоро...",
+    "id": "GigaSynapse/63",
+    "url": "https://t.me/GigaSynapse/63",
+    "date": "2026-12-31T16:09:53+00:00",
+    "text": "",
+    "image": "//telegram.org/img/emoji/40/E29DA4.png"
+   },
+   {
+    "id": "GigaSynapse/62",
+    "url": "https://t.me/GigaSynapse/62",
+    "date": "2026-12-31T16:09:50+00:00",
+    "text": "",
+    "image": "//telegram.org/img/emoji/40/E29DA4.png"
+   },
+   {
+    "id": "GigaSynapse/1",
+    "url": "https://t.me/GigaSynapse/1",
+    "date": "2026-06-15T15:47:28+00:00",
+    "text": "Channel created",
     "image": ""
-   },
-   {
-    "id": "GigaSynapse/56",
-    "url": "https://t.me/GigaSynapse/56",
-    "date": "2026-11-21T21:15:26+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/F09F94A5.png"
-   },
-   {
-    "id": "GigaSynapse/54",
-    "url": "https://t.me/GigaSynapse/54",
-    "date": "2026-10-31T21:19:21+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
-   },
-   {
-    "id": "GigaSynapse/53",
-    "url": "https://t.me/GigaSynapse/53",
-    "date": "2026-09-18T18:16:41+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
-   },
-   {
-    "id": "GigaSynapse/52",
-    "url": "https://t.me/GigaSynapse/52",
-    "date": "2026-08-31T20:33:12+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
-   },
-   {
-    "id": "GigaSynapse/50",
-    "url": "https://t.me/GigaSynapse/50",
-    "date": "2026-08-20T08:30:23+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
-   },
-   {
-    "id": "GigaSynapse/49",
-    "url": "https://t.me/GigaSynapse/49",
-    "date": "2026-08-16T22:13:19+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
-   },
-   {
-    "id": "GigaSynapse/48",
-    "url": "https://t.me/GigaSynapse/48",
-    "date": "2026-08-15T12:44:36+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
-   },
-   {
-    "id": "GigaSynapse/45",
-    "url": "https://t.me/GigaSynapse/45",
-    "date": "2026-08-13T13:01:40+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
-   },
-   {
-    "id": "GigaSynapse/43",
-    "url": "https://t.me/GigaSynapse/43",
-    "date": "2026-08-13T13:01:40+00:00",
-    "text": "",
-    "image": "//telegram.org/img/emoji/40/E29DA4.png"
    }
   ]
  }
