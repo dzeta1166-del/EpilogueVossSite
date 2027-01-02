@@ -1,8 +1,15 @@
 /* Генерируется scripts/update_feeds.py, вручную не правь */
 window.FEEDS = {
  "youtube": {
-  "updated": "2026-12-27T01:33:24Z",
+  "updated": "2027-01-02T01:07:10Z",
   "items": [
+   {
+    "id": "efyCwEXwEo4",
+    "title": "ВСПОМИНАЮ КАК КАРАБКАТЬСЯ [White Knuckle]",
+    "url": "https://www.youtube.com/watch?v=efyCwEXwEo4",
+    "date": "2027-01-01T21:41:03+00:00",
+    "image": "https://i2.ytimg.com/vi/efyCwEXwEo4/hqdefault.jpg"
+   },
    {
     "id": "Uvgl2L1NZxQ",
     "title": "БАРАНОИДЫ ЗАТАЩИЛИ РАН ФЛИПОМ! [tboi r+ daily run]",
